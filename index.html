@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Квиз тест</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="quiz-container">
+        <h1>Тест по основам веб-программирования</h1>
+        <h2 id="question">Вопросы</h2>
+
+        <div id="answers">
+            <button onclick="checkAnswer(0)"></button>
+            <button onclick="checkAnswer(1)"></button>
+            <button onclick="checkAnswer(2)"></button>
+            <button onclick="checkAnswer(3)"></button>
+        </div>
+        <p id="result"></p>
+
+        <button id="restart" onclick="restartQuiz()" style="display: none;">
+            Начать заново
+        </button>
+    </div>
+    <script src="index.js"></script>
+</body>
+</html>
